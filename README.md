@@ -1,4 +1,4 @@
-🛍️ Ecommerce App Flutter & Firebase
+#🛍️ Ecommerce App Flutter & Firebase
 A mobile ecommerce application built with Flutter, Dart, and Firebase. The app features a clean shopping interface, product browsing, category filters, product details, favorites, and a shopping cart.
 
 📱 Screenshots Showcase
