@@ -2,7 +2,7 @@
 
 A mobile ecommerce application built with Flutter, Dart, and Firebase. The app features a clean shopping interface, product browsing, category filters, product details, favorites, and a shopping cart.
 
-## 📱 SCREENSHOTS SHOWCASE
+## 📱 SCREENSHOTS
 
 <img width="1600" height="938" alt="image" src="https://github.com/user-attachments/assets/ee001c6f-7545-4f92-a60d-db3c5caa83e5" />
 
